@@ -1,0 +1,15 @@
+text = """
+Contact me: 
+Brian Tracey
+
+brian@brianwtracey.com
+
++1 (484) 598-0646
+
+LinkedIn | GitHub"""
+[server]
+  addr     = ":2222"
+  host_key = "./host_key.pem"
+[highscores]
+  path = "./highscores.json"
+  max  = 10
